@@ -1,4 +1,4 @@
-# 🤖 EmoSense-AI
+# 🤖 EmoSense-AI !
 
 **EmoSense-AI** is a hybrid real-time emotion detection system that combines facial expression analysis and voice tone recognition to predict human emotions. It uses deep learning, computer vision, and signal processing to power affective computing.
 
